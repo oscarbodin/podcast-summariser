@@ -1,0 +1,10 @@
+# Podcast audio files — can be large, no need to track
+episodes/
+
+# Tracks which episodes have been processed
+.seen.json
+
+# Python
+__pycache__/
+*.pyc
+.env
